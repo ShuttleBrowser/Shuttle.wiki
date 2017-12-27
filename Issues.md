@@ -2,26 +2,18 @@
 
 This page will list all known issues for Shuttle, and how to report new or unknow issues.
 
-## Windows's known issues
+## Known issues
 
-### No navigation bar appears. <br>
+### No navigation bar appears. (Windows) <br>
 This was a problem with the translation system. <br>
 _Corrected in release 1.2.2._
 <br>
-### Windows can't launch the setup. <br>
+### Windows can't launch the setup. (Windows) <br>
 The setup may be corrupt during the downloading.
 > Try to download the setup again.<br>
-### Bookmarks doesn't appear. <br>
+### Bookmarks doesn't appear. (Windows) <br>
 Shuttle can't refresh your bookmarks.
 _Corrected un release 1.2.8._
-
-## Debian known issues
-
-_No known issues for Debian._
-
-## Mac known issues
-
-_No known issues for Mac._
 
 ## Report an issue
 
