@@ -10,8 +10,7 @@ _Corrected in release 1.2.2._
 <br>
 ### Windows can't launch the setup. <br>
 The setup may be corrupt during the downloading.
-> Try to download the setup again.
-<br>
+> Try to download the setup again.<br>
 ### Bookmarks doesn't appear. <br>
 Shuttle can't refresh your bookmarks.
 _Corrected un release 1.2.8._
