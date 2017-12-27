@@ -15,14 +15,6 @@ The setup may be corrupt during the downloading.
 Shuttle can't refresh your bookmarks.
 _Corrected un release 1.2.8._
 
-## Debian (GNU)
-
-_No known issues._
-
-## Mac (MacOs)
-
-_No known issues._
-
 # Report an issue
 
 For reporting an issue, please contact us at [support@getshuttle.xyz](mailto:support@getshuttle.xyz), or by twitter private message. <br>
