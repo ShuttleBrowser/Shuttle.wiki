@@ -1,6 +1,6 @@
 # Known issues
 
-This page will list all known issues for Shuttle, and how to report new or unknow issues.
+This page will list all known issues for Shuttle, and how to report new or unknown issues.
 
 ## Windows (7, 8, 10)
 
