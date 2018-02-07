@@ -28,9 +28,10 @@ _No known issues._
 
 ## Mac
 
-### I can't launch Shuttle because it isn't know by Apple. <br>
+### I can't launch Shuttle because it isn't identified by Apple. <br>
 We didn't paid for an apple software registration, that cost to much.
-> In apple settings, set Shuttle as verified software.<br>
+> Autorize applications from unidentified developers<br>
+https://support.apple.com/kb/PH25088?locale=en_US
 
 # Report an issue
 
