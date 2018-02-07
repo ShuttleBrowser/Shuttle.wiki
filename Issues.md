@@ -26,7 +26,7 @@ _Corrected un release 1.2.8._
 
 _No known issues._
 
-## MacOs (1.9+)
+## MacOS (1.9+)
 
 ### I can't launch Shuttle because it isn't identified by Apple. <br>
 We didn't paid for an apple software registration, that cost to much.
