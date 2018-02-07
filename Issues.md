@@ -11,7 +11,7 @@ The setup may be corrupt during the downloading.
 The Shuttle's executable was corrupted / deleted.
 > Install Shuttle again, and add it in your antivirus exclusions. <br>
 ### "Just in time debugger" error <br>
-Visual studio may interfere with Shuttle
+Visual studio may interfere with Shuttle.
 > Disable the "Just in time debugger" in Visual Studio. <br>
 https://msdn.microsoft.com/fr-FR/library/k8kf6y2a(v=vs.90).ASPX
 ### No navigation bar appears. <br>
