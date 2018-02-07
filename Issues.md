@@ -2,7 +2,7 @@
 
 This page will list all known issues for Shuttle, and how to report new or unknown issues.
 
-## Windows (7, 8, 10)
+## Windows (7+)
 
 ### Windows can't launch the setup. <br>
 The setup may be corrupt during the downloading.
@@ -22,11 +22,11 @@ _Corrected in release 1.2.2._
 Shuttle can't refresh your bookmarks. <br>
 _Corrected un release 1.2.8._
 
-## Debian (GNU)
+## GNU/Linux Debian (Xfce and Mate)
 
 _No known issues._
 
-## Mac
+## MacOs (1.9+)
 
 ### I can't launch Shuttle because it isn't identified by Apple. <br>
 We didn't paid for an apple software registration, that cost to much.
